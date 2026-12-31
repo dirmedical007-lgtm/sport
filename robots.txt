@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sport.adilhouari.pro/sitemap.xml
+Sitemap: https://sport.adilhouari.com/sitemap.xml

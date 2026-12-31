@@ -2,8 +2,8 @@
 
 > Site indépendant consacré à la médecine du sport et aux consultations du Dr Adil Houari à Bouskoura (Casablanca, Maroc).
 
-Site officiel : https://sport.adilhouari.pro/
-Page principale : https://sport.adilhouari.pro/
+Site officiel : https://sport.adilhouari.com/
+Page principale : https://sport.adilhouari.com/
 
 ## Présentation
 
@@ -32,9 +32,9 @@ Horaires indiqués sur le site : lundi à vendredi 09:30–18:00 ; samedi 09:00�
 
 ## Ressources
 
-- [Site Sport](https://sport.adilhouari.pro/)
-- [Sitemap du site Sport](https://sport.adilhouari.pro/sitemap.xml)
-- [Site principal du cabinet](https://adilhouari.pro/)
+- [Site Sport](https://sport.adilhouari.com/)
+- [Sitemap du site Sport](https://sport.adilhouari.com/sitemap.xml)
+- [Site principal du cabinet](https://adilhouari.com/)
 
 ## Notes
 
